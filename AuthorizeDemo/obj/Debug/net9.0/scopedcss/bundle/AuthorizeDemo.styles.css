@@ -1,0 +1,49 @@
+/* _content/AuthorizeDemo/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-pig0ph5ikb] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-pig0ph5ikb] {
+  color: #0077cc;
+}
+
+.btn-primary[b-pig0ph5ikb] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-pig0ph5ikb], .nav-pills .show > .nav-link[b-pig0ph5ikb] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-pig0ph5ikb] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-pig0ph5ikb] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-pig0ph5ikb] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-pig0ph5ikb] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-pig0ph5ikb] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
